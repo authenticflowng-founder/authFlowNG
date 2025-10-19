@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your OTP Code</title>
+    <style>
+        body { background-color: #121212; color: #ffffff; font-family: Arial, sans-serif; }
+        .card { background-color: #1e1e1e; padding: 20px; border-radius: 8px; max-width: 400px; margin: 20px auto; box-shadow: 0 4px 8px rgba(0,0,0,0.5); }
+        .otp { color: #00ff00; font-size: 32px; font-weight: bold; text-align: center; }
+        .footer { text-align: center; color: #amber; font-size: 12px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Your One-Time Password</h2>
+        <p>Use this code to complete your action:</p>
+        <div class="otp">{{OTP}}</div>
+        <p>This code expires in 5 minutes.</p>
+        <div class="footer">💚 {{BRAND}} — {{TAGLINE}}</div>
+    </div>
+</body>
+</html>
